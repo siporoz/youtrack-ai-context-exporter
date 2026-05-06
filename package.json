@@ -1,0 +1,23 @@
+{
+  "name": "youtrack-ai-context-exporter",
+  "version": "0.1.0",
+  "description": "Chrome extension that copies YouTrack issue context as Markdown for LLM workflows.",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siporoz/youtrack-ai-context-exporter.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.303",
+    "@types/node": "^25.6.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12"
+  }
+}
